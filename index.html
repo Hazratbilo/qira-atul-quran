@@ -125,7 +125,7 @@
               class="fa-solid fa-envelope font-size-m"></i></button>
           <div class="col align-center">
             <h1 class="fs-6 fw-normal">Email</h1>
-            <h1 class="fs-5 text-break">qiraatulquranonlineacademy@gmail.com</h1>
+            <h1 class="fs-5 text-break">qiraatulquran18@gmail.com</h1>
           </div>
         </div>
         <div class="row p-3">
@@ -137,29 +137,31 @@
           </div>
         </div>
       </div>
-      <form class="row g-3 col-md-6">
+      <form class="row g-3 col-md-6" name="home-contact" method="POST" data-netlify="true" netlify-honeypot="website" action="/thank-you.html">
+        <input type="hidden" name="form-name" value="home-contact">
         <div class="col-md">
           <label for="name" class="form-label">NAME</label>
-          <input type="text" class="form-control" id="name">
+          <input type="text" class="form-control" id="name" name="name" autocomplete="name" required maxlength="100">
         </div>
 
         <div class="col-md-6">
           <label for="number" class="form-label">NUMBER</label>
-          <input type="tel" class="form-control" id="number">
+          <input type="tel" class="form-control" id="number" name="phone" autocomplete="tel" maxlength="30">
         </div>
 
         <div class="col-md-12">
           <label for="inputEmail4" class="form-label">Email</label>
-          <input type="email" class="form-control" id="inputEmail4">
+          <input type="email" class="form-control" id="inputEmail4" name="email" autocomplete="email" required maxlength="254">
         </div>
 
         <div class="col-md-12">
-          <label for="info" class="form-label">info</label>
-          <textarea class="form-control" id="info" rows="5"></textarea>
+          <label for="info" class="form-label">Message</label>
+          <textarea class="form-control" id="info" name="message" rows="5" required maxlength="5000"></textarea>
         </div>
 
         <div class="col-12">
-          <button type="submit" class="btn btn-warning">Sign in</button>
+          <button type="submit" class="btn btn-warning">Send message</button>
+          <div class="visually-hidden"><label for="home-website">Leave this field empty</label><input id="home-website" name="website" tabindex="-1" autocomplete="off"></div>
         </div>
       </form>
     </div>
