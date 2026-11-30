@@ -45,7 +45,7 @@ if (contactForm) {
       contactForm.reset();
     } catch (error) {
       console.error('EmailJS send failed:', error);
-      status.textContent = 'Your message could not be sent. Please email qiraatulquran18@gmail.com or call 09033235152.';
+      status.textContent = 'Your message could not be sent. Please email qiraatulquran18@gmail.com or call +234 903 323 5152.';
       status.className = 'form-status is-error';
     } finally {
       submit.disabled = false;
@@ -53,3 +53,4 @@ if (contactForm) {
     }
   });
 }
+
